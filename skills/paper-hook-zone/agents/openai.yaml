@@ -1,0 +1,4 @@
+interface:
+  display_name: "paper-hook-zone"
+  short_description: "按故事卡写标题、摘要、引言开头和贡献段，并检查每个承诺能否兑现"
+  default_prompt: "使用 $paper-hook-zone 按故事卡为我的论文写标题、摘要和引言开头，并做承诺兑现检查。"

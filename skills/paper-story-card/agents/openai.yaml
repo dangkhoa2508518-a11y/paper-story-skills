@@ -1,0 +1,4 @@
+interface:
+  display_name: "paper-story-card"
+  short_description: "动笔前为整篇论文定故事：选壳、找但是、排证据链，产出故事卡"
+  default_prompt: "使用 $paper-story-card 根据我的研究结果和目标期刊，为整篇论文定故事并生成故事卡。"
